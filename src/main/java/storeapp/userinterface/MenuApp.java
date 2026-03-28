@@ -135,6 +135,11 @@ public class MenuApp {
     }
 
 
+    public void showMenuProduct(){
+
+    }
+
+
     public void customerMenuAdmin(){
 
         System.out.println("Menu Cliente");
